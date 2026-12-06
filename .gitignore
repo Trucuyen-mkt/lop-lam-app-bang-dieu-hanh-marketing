@@ -1,0 +1,41 @@
+# Biến môi trường và bí mật
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*token*
+*credential*
+service-account*.json
+
+# Khoá SSH
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*.ppk
+
+# Tệp xuất dữ liệu khách
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.xlsm
+*.ods
+
+# Cấu hình Claude cục bộ
+.claude/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db

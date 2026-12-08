@@ -6,9 +6,20 @@ import { usePhien } from "./phien";
 import { timMan } from "@/lib/man-hinh";
 import { duocXem } from "@/lib/quyen";
 import { ManHieuQuaQuangCao } from "./man/hieu-qua-quang-cao";
+import { ManBaoCaoThang } from "./man/bao-cao-thang";
+import { ManDoiSoatChi } from "./man/doi-soat-chi";
+import { ManSoCungKy } from "./man/so-cung-ky";
+import { ManNoiDungTuNhien } from "./man/noi-dung-tu-nhien";
+import { ManCongViec } from "./man/cong-viec";
 
 const MAN_DA_LAM: Record<string, React.ComponentType> = {
   "hieu-qua-quang-cao": ManHieuQuaQuangCao,
+  "bao-cao-thang": ManBaoCaoThang,
+  "doi-soat-chi": ManDoiSoatChi,
+  "so-cung-ky": ManSoCungKy,
+  "noi-dung-tu-nhien": ManNoiDungTuNhien,
+  "viec-cua-toi": () => <ManCongViec ten="Việc của tôi" moTa="Việc đang mở, quá hạn, chờ duyệt và giờ việc của bạn." />,
+  "bang-viec": () => <ManCongViec ten="Bảng việc" moTa="Toàn bộ việc dạng bảng: lọc theo trạng thái, sắp theo hạn, ưu tiên, người làm." />,
 };
 
 export function HienMan({ goc, slug }: { goc: string; slug: string }) {

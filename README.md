@@ -2,8 +2,20 @@
 
 Web app cá nhân giúp một người làm **Digital Ads + Content** theo dõi hiệu quả quảng cáo, lên kế hoạch bài đăng, đặt việc cho các phòng (Design / Media / Content) và tự đo hiệu suất làm việc — gom vào một chỗ thay vì nhiều file Excel.
 
-> Kho này hiện chỉ chứa **bản mô tả sản phẩm** (đặc tả chức năng). Chưa có mã nguồn.
-> Mọi tên, số liệu trong tài liệu đều là ví dụ minh hoạ, không phải dữ liệu thật.
+> Đang làm: **bước 1 — khung app** (thư mục [`web/`](web)). Đăng nhập bằng tài khoản mẫu, menu trái theo quyền, chế độ sáng/tối, bảng dữ liệu dùng chung, màn mẫu *Hiệu quả quảng cáo* chạy bằng số giả.
+> Mọi tên, số liệu trong kho đều là ví dụ minh hoạ, không phải dữ liệu thật.
+
+## Chạy thử trên máy
+
+Cần Node.js 20 trở lên.
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
+Mở http://localhost:3000, chọn một tài khoản mẫu (Nhân viên Ads, Nhân viên Content hoặc Quản lý).
 
 ## Ai dùng
 
